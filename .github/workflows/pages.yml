@@ -27,8 +27,8 @@ jobs:
           mkdir site
           gh release download "${{ inputs.tag }}" \
             --repo "$GITHUB_REPOSITORY" \
-            --pattern wasm-build.zip
-          unzip -q wasm-build.zip -d site
+            --pattern wasmbuild.zip
+          unzip -q wasmbuild.zip -d site
           ls -lh site
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
